@@ -14,6 +14,8 @@ El dashboard incluye:
 - **Barras Top N** de sectores con mayor y menor entrada de capital
 - **Tabla expandible** con los datos normalizados completos
 
+![image alt](https://github.com/hijjuani/rotacion-sectorial-dashboard/blob/cee552a725b1c529101c0673b13e3ca94a66ce00/Dashboard%20Preview.jpg)
+
 ---
 
 ## 🧠 Teoría
